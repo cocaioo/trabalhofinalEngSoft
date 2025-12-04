@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+header {
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(135deg, #1e293b, #0f172a 50%, #111827);
+  border-bottom: 1px solid #1f2937;
+}
+h1 { margin: 0; font-size: 28px; }
+.subtitle { margin: 8px 0 0; color: #94a3b8; }
+main {
+  max-width: 980px;
+  margin: 24px auto 40px;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+.card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+label { display: block; margin-bottom: 10px; color: #cbd5e1; font-weight: 600; }
+input, button { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #1f2937; background: #0b1220; color: #e2e8f0; }
+button { background: linear-gradient(135deg, #2563eb, #1d4ed8); border: none; cursor: pointer; font-weight: 700; }
+button:hover { filter: brightness(1.1); }
+#btn-recarregar { width: auto; }
+.hint { font-size: 12px; color: #94a3b8; }
+.status { min-height: 18px; font-size: 13px; }
+#votacoes-list { display: flex; flex-direction: column; gap: 12px; }
+.votacao { border: 1px solid #1f2937; border-radius: 12px; padding: 12px; background: #0b1220; }
+.votacao-header { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.votacao .titulo { margin: 0; font-size: 18px; }
+.votacao .descricao { margin: 2px 0 4px; color: #94a3b8; }
+.votacao .meta { margin: 0; font-size: 12px; color: #cbd5e1; }
+.status-badge { padding: 6px 10px; border-radius: 999px; font-size: 12px; background: #1f2937; color: #cbd5e1; }
+.opcoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.opcao-btn { padding: 10px 12px; border-radius: 10px; border: 1px solid #1f2937; background: #111827; color: #e2e8f0; cursor: pointer; }
+.opcao-btn:hover { border-color: #2563eb; }
+.success { color: #22c55e; }
+.error { color: #ef4444; }

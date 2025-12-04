@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Votação Condomínio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Votação do Condomínio</h1>
+    <p class="subtitle">Login, listagem de votações e envio de votos</p>
+  </header>
+
+  <main>
+    <section class="card" id="login-card">
+      <h2>Login</h2>
+      <label>Usuário
+        <input id="username" type="text" placeholder="admin">
+      </label>
+      <label>Senha
+        <input id="password" type="password" placeholder="admin123">
+      </label>
+      <button id="btn-login">Entrar</button>
+      <p class="hint">Use admin/admin123 após rodar <code>/admin/seed</code>.</p>
+      <p class="status" id="login-status"></p>
+    </section>
+
+    <section class="card" id="votacoes-card">
+      <div class="card-header">
+        <h2>Votações</h2>
+        <button id="btn-recarregar">Recarregar</button>
+      </div>
+      <div id="votacoes-list"></div>
+    </section>
+  </main>
+
+  <template id="votacao-template">
+    <div class="votacao">
+      <div class="votacao-header">
+        <div>
+          <h3 class="titulo"></h3>
+          <p class="descricao"></p>
+          <p class="meta"></p>
+        </div>
+        <div class="status-badge"></div>
+      </div>
+      <div class="opcoes"></div>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
